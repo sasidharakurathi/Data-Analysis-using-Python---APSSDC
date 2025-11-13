@@ -1,0 +1,8 @@
+1. write a python program to check whether a number is perfect or not
+2. i/p: 657892
+    o/p: 9 7 5 -> odd digits 
+3. i/p: [3,4,6,8,9]
+    o/p: {3: 9,4:16,6:36,8:64,9:81}
+
+
+--- Data Analysis using Python ---
